@@ -1,4 +1,4 @@
-Mr. Sarun Chalermrungroj
+Mr. Saran Chalermrungroj
 - Add new featured Power up 
 
 Mr.Pongsathorn Supphakoson
