@@ -26,6 +26,8 @@ Ans.	There are byte , short , int , long , float  , double , boolean ,and char. 
 
 
 ArrayList<Integer>numList = new ArrayList<Integer>();
+
+
 int num = 5;
 
 numList.add(num);     // autoboxing (int --> Integer)
@@ -95,23 +97,36 @@ Ans.	The classes those contain the possible data such as gender , color ,  grade
 
 
 public class Enum {
+
     public static void main(String args[]){
+
         Grade grade = Grade.A;
+
         int score = 0;
+
         switch( grade ) {
+
             case A : score = 4; break;
+
             case B : score = 3; break;  
+
             case C : score = 2; break;
+
             case D : score = 1; break;
+
         }
  
+
         System.out.println( "Grade " + grade + " : Score = " + score );     
  
     }
+
 }
  
 enum Grade {
+
     A, B, C, D
+
 }
 
 
