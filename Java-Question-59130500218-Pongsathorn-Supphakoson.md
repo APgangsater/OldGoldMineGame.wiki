@@ -1,4 +1,8 @@
                                               Java Question
+
+
+
+
 1.Why is Java called the “Platform Independent Programming Language”?
 
 Ans. After java is executed , it can run on any platform without executed again.
@@ -15,13 +19,20 @@ Ans. JRE is for execution , but JDK is for execution , compilation and developme
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 
 
-Ans.	There are byte , short , int , long , float  , double , boolean ,and char. Autoboxing is  the primitive data’s conversion by Java compiler between their consistent object wrapper classes .  If the conversion goes different ways, it calls unboxing. For example
+Ans.	There are byte , short , int , long , float  , double , boolean ,and char. Autoboxing is  the primitive data’s conversion by Java compiler between their consistent object wrapper classes .  If the conversion goes different ways, it calls unboxing.
+
+
+ For example
+
+
 ArrayList<Integer>numList = new ArrayList<Integer>();
 int num = 5;
 
 numList.add(num);     // autoboxing (int --> Integer)
 
 int value = numList.get(0);     // unboxing (Integer --> int)
+
+
 
 
 
