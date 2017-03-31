@@ -1,0 +1,6 @@
+Mr. Saran Chalermrungroj 59130500228
+-Merge 3 difficulties into one class.
+-Merge buttons(Start and Try).
+-Change power up spawn.
+-Add new power up image.
+-Add fade out effect.
