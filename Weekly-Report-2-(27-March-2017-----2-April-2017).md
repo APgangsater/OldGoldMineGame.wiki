@@ -4,3 +4,5 @@ Mr. Saran Chalermrungroj 59130500228
 -Change power up spawn.  
 -Add new power up image.  
 -Add fade out effect.  
+-Add User's input.
+-Modified the warping system.
