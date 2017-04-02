@@ -6,3 +6,4 @@ Mr. Saran Chalermrungroj 59130500228
 -Add fade out effect.  
 -Add User's input.  
 -Modified the warping system.  
+-Commited in 4b858c6 and cb2e8bd.  
